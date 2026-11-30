@@ -1,0 +1,90 @@
+
+/* Estil general de la pàgina */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* Capçalera */
+header {
+    width: 100%;
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* Menú de navegació */
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Efecte hover */
+nav a:hover {
+    color: #27ae60;
+    text-decoration: underline;
+}
+
+/* Contingut principal */
+main {
+    width: 70%;
+    padding: 20px;
+}
+
+/* Estil dels articles */
+article {
+    background-color: white;
+    border-left: 4px solid #27ae60;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Barra lateral */
+aside {
+    width: 28%;
+    background-color: #ecf0f1;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+aside h2 {
+    color: #196b3b;
+}
+
+aside li::marker {
+    color: #27ae60;
+}
+
+/* Peu de pàgina */
+footer {
+    width: 100%;
+    background-color: #2c3e50;
+    color: #cccccc;
+    text-align: center;
+    padding: 15px;
+}

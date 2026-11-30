@@ -1,0 +1,162 @@
+
+/* Estil general de la pàgina */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f3ed;
+    color: #333333;
+}
+
+/* Capçalera */
+header {
+    background-color: #344b3d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-top: 0;
+}
+
+/* Menú de navegació */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+/* Efecte hover del menú */
+nav a:hover {
+    background-color: #56735e;
+}
+
+/* Enllaç de la pàgina activa */
+nav a[aria-current="page"] {
+    background-color: #56735e;
+    font-weight: bold;
+}
+
+/* Contingut principal */
+main {
+    width: 85%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Estil de les seccions */
+section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* Títols secundaris */
+h2 {
+    color: #344b3d;
+}
+
+/* Paràgrafs */
+p {
+    line-height: 1.6;
+}
+
+/* Cita de la UNESCO */
+blockquote {
+    background-color: #e5ebe5;
+    border-left: 4px solid #56735e;
+    padding: 15px;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+/* Estil de la taula */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    font-weight: bold;
+    padding: 15px;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Capçalera de la taula */
+thead {
+    background-color: #344b3d;
+    color: white;
+}
+
+/* Files alternes de la taula */
+tbody tr:nth-child(even) {
+    background-color: #f1f3ef;
+}
+
+/* Peu de la taula */
+tfoot {
+    background-color: #e5ebe5;
+    font-weight: bold;
+}
+
+tfoot td {
+    text-align: center;
+}
+
+/* Llistes del contingut principal */
+main li {
+    margin-bottom: 10px;
+}
+
+/* Imatges i descripcions */
+figure {
+    text-align: center;
+    margin: 20px 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+figcaption {
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* Enllaços externs */
+main a {
+    color: #344b3d;
+}
+
+main a:hover {
+    color: #56735e;
+}
+
+/* Reproductor de vídeo */
+video {
+    max-width: 100%;
+}
+
+/* Peu de pàgina */
+footer {
+    background-color: #344b3d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
